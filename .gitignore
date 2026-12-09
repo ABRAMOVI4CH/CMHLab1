@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+figures/
+report.md
+report.pdf
+report_print.html
+build_pdf.py
